@@ -1,0 +1,14 @@
+(base) emarine@Eduardos-Laptop Sistemas inteligentes % python n_puzzle_agent.py --run-experiment --num-instances 300 --N 3 --csv resultados_8puzzle.csv
+
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.7)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Generando instancias...
+Corriendo experimento (esto puede tardar)...
+Instancia 0/300
+Instancia 50/300
+Instancia 100/300
+Instancia 150/300
+Instancia 200/300
+Instancia 250/300
+Experimento completado. Resultados guardados en resultados_8puzzle.csv
+Experimento finalizado. Revisa resultados_8puzzle.csv
